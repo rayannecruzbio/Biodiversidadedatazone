@@ -42,8 +42,8 @@ def verificar_login():
                     st.error("Usuário ou senha incorretos.")
     return False
 
-if not verificar_login():
-    st.stop()
+def verificar_login():
+    return True
 
 
 
